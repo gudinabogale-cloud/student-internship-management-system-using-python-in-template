@@ -1,0 +1,95 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO VIEW YOUR DATABASE SCHEMA
+═══════════════════════════════════════════════════════════════
+
+METHOD 1: Read Documentation (Already Have It!)
+────────────────────────────────────────────────────────────────
+Location: backend\DATABASE_SCHEMA.md
+
+This file has:
+✓ Complete table descriptions
+✓ All columns explained
+✓ Relationships diagram
+✓ Business rules
+✓ Example queries
+
+Just open it in any text editor!
+
+
+METHOD 2: Run Python Script (Command Line)
+────────────────────────────────────────────────────────────────
+cd C:\Users\gudin\Desktop\hope\backend
+venv\Scripts\activate
+python view_schema.py
+
+This shows:
+✓ All tables
+✓ All columns with types
+✓ Row counts
+✓ Foreign key relationships
+
+
+METHOD 3: DB Browser for SQLite (Best Visual Tool)
+────────────────────────────────────────────────────────────────
+1. Download from: https://sqlitebrowser.org/dl/
+2. Install it
+3. Open the program
+4. Click "Open Database"
+5. Navigate to: C:\Users\gudin\Desktop\hope\backend\database\app.db
+
+Features:
+✓ Visual table browser
+✓ Browse data in tables
+✓ Execute SQL queries
+✓ Export data
+✓ Database structure view
+
+
+METHOD 4: Use SQLite Command Line
+────────────────────────────────────────────────────────────────
+cd C:\Users\gudin\Desktop\hope\backend\database
+sqlite3 app.db
+
+Then type:
+.schema              # Show all table structures
+.tables              # List all tables
+.schema student      # Show specific table structure
+SELECT * FROM student;  # Query data
+
+
+QUICK SUMMARY OF YOUR TABLES:
+═══════════════════════════════════════════════════════════════
+
+Core Tables:
+├── student (4 rows) - Student profiles and info
+├── company (2 rows) - Company information
+├── coordinator (2 rows) - Academic coordinators
+├── admin (1 row) - System administrators
+├── internship (3 rows) - Internship opportunities
+└── application (2 rows) - Student applications
+
+Transaction Tables:
+├── supervisor_allocation (0 rows) - Coordinator assignments
+├── internship_progress (0 rows) - Progress tracking
+├── evaluation (0 rows) - Performance evaluations
+├── offer_letter (0 rows) - Offer letters
+├── certificate (0 rows) - Completion certificates
+└── weekly_report (0 rows) - Weekly reports
+
+
+YOUR DATABASE:
+═══════════════════════════════════════════════════════════════
+Location: C:\Users\gudin\Desktop\hope\backend\database\app.db
+
+Total Tables: 12
+Format: SQLite 3
+Size: Check file properties
+
+To backup: Just copy app.db to another location!
+
+
+RECOMMENDED:
+═══════════════════════════════════════════════════════════════
+For quick viewing: python view_schema.py
+For browsing data: DB Browser for SQLite
+For documentation: DATABASE_SCHEMA.md

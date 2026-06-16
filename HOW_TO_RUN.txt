@@ -1,0 +1,93 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO RUN THE INTERNSHIP MANAGEMENT SYSTEM
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Open Command Prompt
+────────────────────────────────────────────────────────────────
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+
+
+STEP 2: Navigate to Backend Folder
+────────────────────────────────────────────────────────────────
+cd C:\Users\gudin\Desktop\hope\backend
+
+
+STEP 3: Activate Virtual Environment
+────────────────────────────────────────────────────────────────
+venv\Scripts\activate
+
+You should see (venv) appear at the start of your command line
+
+
+STEP 4: Run the Application
+────────────────────────────────────────────────────────────────
+python app.py
+
+You will see:
+ * Running on http://127.0.0.1:5000
+
+
+STEP 5: Open Your Browser
+────────────────────────────────────────────────────────────────
+Open your web browser and go to:
+
+http://localhost:5000
+
+or
+
+http://127.0.0.1:5000
+
+
+STEP 6: Login
+────────────────────────────────────────────────────────────────
+Admin Login:
+  Username: admin
+  Password: admin123
+
+Coordinator Login:
+  Email: coordinator@example.com
+  Password: coord123
+
+
+TO STOP THE SERVER:
+────────────────────────────────────────────────────────────────
+Press Ctrl + C in the command prompt window
+
+
+IF YOU GET DATABASE ERRORS:
+────────────────────────────────────────────────────────────────
+Run this ONCE before starting the app:
+
+python fix_database.py
+
+This will update your database to the new schema.
+
+
+TROUBLESHOOTING:
+────────────────────────────────────────────────────────────────
+❌ "python is not recognized"
+   → Install Python from https://www.python.org/downloads/
+
+❌ "ModuleNotFoundError: No module named 'flask'"
+   → Run: pip install -r requirements.txt
+
+❌ "Port 5000 is already in use"
+   → Another program is using port 5000
+   → Close other programs or restart your computer
+
+❌ "Virtual environment not found"
+   → Run: python -m venv venv
+   → Then activate it: venv\Scripts\activate
+   → Then install: pip install -r requirements.txt
+
+
+QUICK COMMAND SUMMARY:
+═══════════════════════════════════════════════════════════════
+cd C:\Users\gudin\Desktop\hope\backend
+venv\Scripts\activate
+python app.py
+
+Then open: http://localhost:5000
+═══════════════════════════════════════════════════════════════
